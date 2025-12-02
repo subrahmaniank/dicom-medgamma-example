@@ -2,6 +2,9 @@
 
 This project is a DICOM image analyzer that uses a backend API to parse and analyze DICOM files and a frontend to display the results. It leverages Ollama for LLM-based analysis of the medical images.
 
+sample images are taken from https://www.rubomedical.com/dicom_files/
+
+
 ## Prerequisites
 
 - **Python 3.12+**
